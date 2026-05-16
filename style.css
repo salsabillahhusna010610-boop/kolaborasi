@@ -1,0 +1,425 @@
+html{ 
+      scroll-behavior: smooth;
+    }
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body{
+      background: #ffd6e7;
+      font-family: 'Poppins', sans-serif;
+      transition: 0.4s;
+    }
+
+    /* DARK MODE */
+    body.dark-mode{
+      background: #1f1f1f;
+      color: white;
+    }
+
+    body.dark-mode .card-custom,
+    body.dark-mode .navbar-custom{
+      background: #2d2d2d;
+      color: white;
+    }
+
+    body.dark-mode .progress{
+      background: #444;
+    }
+
+    body.dark-mode .navbar-nav .nav-link{
+      color: white !important;
+    }
+
+    /* NAVBAR */
+    .navbar-custom{
+      width: 85%;
+      margin: 20px auto;
+      border-radius: 20px;
+      background: white;
+      transition: 0.4s;
+      padding: 10px 25px;
+      z-index: 999;
+    }
+
+    .navbar-custom.scrolled{
+      width: 100%;
+      border-radius: 0;
+      margin-top: 0;
+      padding-left: 50px;
+      padding-right: 50px;
+    }
+
+    .navbar-nav .nav-link{
+      color: black;
+      font-size: 14px;
+      margin: 0 10px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .theme-btn{
+      border: none;
+      background: transparent;
+      font-size: 20px;
+    }
+
+    /* CARD */
+    .card-custom{
+      background: #fff;
+      border-radius: 15px;
+      padding: 30px;
+      margin-bottom: 25px;
+      transition: 0.4s;
+    }
+
+    .card-custom,
+    .project-card,
+    .contact-box{
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    /* HERO */
+    .hero{
+      background: linear-gradient(to right, #f6a6c9, #ffd6e7);
+      border-radius: 15px;
+      min-height: 300px;
+      display: flex;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .hero h1{
+      font-family: 'Irish Grover', cursive;
+      font-size: 48px;
+      color: #3d001e;
+
+       opacity: 0;
+      animation: titleShow 1.5s ease forwards;
+    }
+    
+    .hero h2{
+      font-family: 'Irish Grover', cursive;
+      color: #b03a6d;
+
+      opacity: 0;
+      animation: subtitleShow 2s ease forwards;
+      animation-delay: 0.5s;
+    }
+    @keyframes titleShow{
+      from{
+        opacity: 0;
+        transform: translateX(-80px);
+     }
+
+    to{
+      opacity: 1;
+      transform: translateX(0);
+     }
+    }
+    @keyframes subtitleShow{
+      from{
+      opacity: 0;
+      transform: translateY(40px);
+     }
+     
+     to{
+      opacity: 1;
+      transform: translateY(0);
+    }
+    }
+ 
+    /* ROBOT */
+    .hero img{
+      width: 250px;
+
+    animation:
+     robotEntrance 1.5s ease-out,
+     robotFloat 4s ease-in-out infinite 1.5s,
+     robotGlow 2.5s ease-in-out infinite;
+     
+     filter: drop-shadow(0 0 15px rgba(255,255,255,0.6));
+    }
+
+    /* ROBOT MASUK DARI KANAN */
+    @keyframes robotEntrance{
+      0%{
+        opacity: 0;
+        transform: translateX(150px) scale(0.7);
+      }
+      
+      100%{
+        opacity: 1;
+        transform: translateX(0) scale(1);
+      }
+    }
+
+    /* ROBOT MELAYANG */
+    @keyframes robotFloat{
+
+      0%{
+        transform: translateY(0px) rotate(0deg);
+      }
+
+      25%{
+        transform: translateY(-12px) rotate(-4deg);
+      }
+
+      50%{
+        transform: translateY(0px) rotate(0deg);
+      }
+
+       75%{
+        transform: translateY(-12px) rotate(4deg);
+      }
+
+       100%{
+         transform: translateY(0px) rotate(0deg);
+      }
+
+    }
+
+    /* EFEK GLOW */
+    @keyframes robotGlow{
+       0%{
+         filter: drop-shadow(0 0 10px #fff);
+      }
+
+       50%{
+          filter: drop-shadow(0 0 25px #ff9ec9);
+      } 
+
+       100%{
+          filter: drop-shadow(0 0 10px #fff);
+      }
+
+    }
+
+    /* TITLE */
+    .section-title{
+      font-family: 'Irish Grover', cursive;
+      text-align: center;
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+
+    /* ABOUT */
+    .profile-img{
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .btn-exp{ 
+      display: inline-block;
+      background: #f6c6dc; 
+      border: none; 
+      border-radius: 12px; 
+      padding: 10px 30px; 
+      margin-top: 20px; 
+      color: black; 
+      text-decoration: none; 
+      transition: 0.3s; 
+    } 
+    
+    .btn-exp:hover{ 
+      background: #f6c6dc; 
+      color: white; 
+    }
+    
+    /* SKILLS */
+    
+    .skill-box{
+      border: 1px solid #d36c98;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .progress{
+      height: 18px;
+      border-radius: 20px;
+      background: #ddd;
+    }
+
+    .progress-bar{
+      background: #f6b3cf;
+      border-radius: 20px;
+    }
+
+    .skill-icon{
+      width: 45px;
+    }
+
+    @media(max-width:768px){
+
+      .hero{
+        text-align: center;
+      }
+
+      .hero img{
+        width: 180px;
+        margin-top: 20px;
+      }
+
+      .hero h1{
+        font-size: 35px;
+      }
+
+      .section-title{
+        font-size: 35px;
+      }
+
+      .navbar-custom{
+        width: 95%;
+      }
+    }
+     /* PROJECT */
+     .project-section{
+        text-align: center;
+        margin-top: 50px;
+    }
+
+     .project-title{
+        font-family: 'Irish Grover', cursive;
+        font-size: 50px; /* diperkecil */
+        color: #111;
+        position: relative;
+        display: inline-block;
+        margin-bottom: 50px;
+        letter-spacing: 3px;
+    }
+     /* Garis bawah */
+     .project-title::after{
+       content: "";
+       position: absolute;
+       left: 50%;
+       transform: translateX(-50%);
+       bottom: -15px;
+
+       width: 220px;      /* panjang garis */
+       height: 5px;       /* ketebalan garis */
+
+       background: linear-gradient(to right, #ffb6d9, #ff69b4);
+      border-radius: 20px;
+    }
+
+    .project-card{
+      background: white;
+      border: 1.5px solid black;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: 0.3s;
+      height: 100%;
+
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-card .p-3{
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    /* DARK MODE PROJECT */
+    body.dark-mode .project-card{
+      background: #2d2d2d;
+      border: 1px solid white;
+    }
+    
+    body.dark-mode .project-card h4,
+    body.dark-mode .project-card p{
+      color: white;
+    }
+    
+    
+    .see-btn{
+      background: #f6c6dc;
+      padding: 8px 25px;
+      border-radius: 20px;
+      text-decoration: none;
+      color: black;
+      margin-top: auto;
+      align-self: flex-end;
+      transition: 0.3s;
+    }.contact-section{ 
+      padding: 50px 0;
+    }
+
+    .contact-icon{
+      font-size: 45px;
+    }
+
+    .vertical-line{
+      width: 2px;
+      height: 250px;
+      background: #555;
+     }
+
+    .contact-box{
+      background: #f6bfd6;
+      border: 1.5px solid black;
+      border-radius: 15px;
+      padding: 30px;
+    }
+
+    .custom-input{
+      border: none;
+      border-radius: 15px;
+      padding: 15px;
+      margin-top: 8px;
+      font-size: 18px;
+    }
+
+    .custom-input:focus{
+      box-shadow: none;
+      border: none;
+    }
+
+    .send-btn{
+      background: white;
+      border: none;
+      padding: 12px 40px;
+      border-radius: 15px;
+      font-weight: 600;
+      margin-top: 25px;
+      transition: 0.3s;
+    }
+    /* footer */
+    .send-btn:hover{
+      background: #f0f0f0;
+    }
+
+    body.dark-mode .footer{
+      background: #2d2d2d;
+    }
+
+    body.dark-mode .footer-text,
+    body.dark-mode .social-icon{ 
+      color: white;
+    }
+
+    .footer{ 
+      background: #f3f3f3;
+      padding: 25px 0;
+    }
+
+    .footer-text{
+      font-size: 32px;
+      margin: 0;
+    }
+
+    .social-icon{
+     font-size: 55px;
+     color: black;
+     margin-left: 15px;
+     transition: 0.3s;
+    }
+
+    .social-icon:hover{
+      color: #d86b9d;
+    }
