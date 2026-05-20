@@ -212,7 +212,7 @@ html{
       object-fit: cover;
       border-radius: 50%;
     }
-
+    
     .btn-exp{ 
       display: inline-block;
       background: #f6c6dc; 
@@ -220,6 +220,7 @@ html{
       border-radius: 12px; 
       padding: 10px 30px; 
       margin-top: 20px; 
+      margin-left: -1500px;
       color: black; 
       text-decoration: none; 
       transition: 0.3s; 
@@ -230,8 +231,13 @@ html{
       color: white; 
     }
     
-    /* SKILLS */
+    .experience-btn{
+    margin-left: -180px;
+    margin-top: 20px;
+    display: inline-block;
+    }
     
+    /* SKILLS */
     .skill-box{
       border: 1px solid #d36c98;
       border-radius: 12px;
@@ -325,6 +331,19 @@ html{
       flex-grow: 1;
     }
 
+    .project-img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+  }
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
     /* DARK MODE PROJECT */
     body.dark-mode .project-card{
       background: #2d2d2d;
@@ -346,7 +365,8 @@ html{
       margin-top: auto;
       align-self: flex-end;
       transition: 0.3s;
-    }.contact-section{ 
+    }
+    .contact-section{ 
       padding: 50px 0;
     }
 
@@ -389,7 +409,8 @@ html{
       margin-top: 25px;
       transition: 0.3s;
     }
-    /* footer */
+
+     /* footer */
     .send-btn:hover{
       background: #f0f0f0;
     }
@@ -405,16 +426,16 @@ html{
 
     .footer{ 
       background: #f3f3f3;
-      padding: 25px 0;
+      padding: 2px 0;
     }
 
     .footer-text{
-      font-size: 32px;
+      font-size: 16px;
       margin: 0;
     }
 
     .social-icon{
-     font-size: 55px;
+     font-size: 30px;
      color: black;
      margin-left: 15px;
      transition: 0.3s;
